@@ -1,5 +1,11 @@
 # munarium-clients-publish
 
+> [!IMPORTANT]
+> **Development of the client publishing tools has moved to [iokaio/munarium](https://github.com/iokaio/munarium).**
+> Find the planner and workflow source in [`clients/release-tools/`](https://github.com/iokaio/munarium/tree/main/clients/release-tools).
+> Open new [issues](https://github.com/iokaio/munarium/issues) and [pull requests](https://github.com/iokaio/munarium/pulls) there.
+> This repository still runs the live client package publishing workflow.
+
 The one place Munarium client packages are built for release and published
 from. The clients, their tests and their CI live with the service they speak
 to; this repository holds only the publishing workflow and the credentials, so
@@ -184,9 +190,10 @@ trusted-publisher registrations tied to this repository.
 
 ## Contributing, support, security
 
-Signed-off pull requests, no CLA ([CONTRIBUTING.md](CONTRIBUTING.md)); a change to `publish.yml`
-comes with a linked rehearsal run. Questions go to Discussions, defects in the workflow or planner
-to Issues, defects in a published package to its source repository, and suspected vulnerabilities to
-the private channel [SECURITY.md](SECURITY.md) names, never a public issue. What is and is not
+Submit signed-off pull requests to the [monorepo](https://github.com/iokaio/munarium/blob/main/clients/release-tools/CONTRIBUTING.md).
+Changes to the live `publish.yml` still require a linked rehearsal run in this repository.
+Questions go to Discussions and defects in a published package to its source repository.
+Report suspected vulnerabilities through the private channel
+[SECURITY.md](SECURITY.md) names, never a public issue. What is and is not
 supported: [SUPPORT.md](SUPPORT.md). Conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). History of
 the workflow: [CHANGELOG.md](CHANGELOG.md).
